@@ -1,0 +1,5 @@
+## Custom Theme (`@theme`)
+I looked at brutalist colour palettes, which are very monochromatic, and chose two concrete tones (`--color-concrete: #e7e5e4` and `--color-darkconcrete: #363534`) paired with a safety red accent (`--color-safetyred: #dc2626`) to add contrast—especially on hover states. Defining them inside Tailwind's `<style type="text/tailwindcss">` `@theme` block allowed me to use them directly as utility classes like `bg-concrete`, `text-safetyred`, and `border-darkconcrete` across all three pages.
+
+## CSS Grid Challenge
+One specific challenge was aligning the **Contact page (`contact.html`)** form and right-hand location/map panel side by side without using `position: absolute` or breaking on mobile. Initially, mismatched column scales caused alignment issues between the form and the map. I solved this by wrapping both in a shared `<main>` container using `grid grid-cols-1 lg:grid-cols-12 gap-8`—giving the form `lg:col-span-7` and the `<aside>` panel `lg:col-span-5`. This kept both columns aligned on desktop while automatically stacking into a single column on smaller screens.

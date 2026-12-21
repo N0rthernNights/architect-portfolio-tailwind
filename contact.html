@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+    <!-- Beginner Developer Milestones -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --color-concrete: #e7e5e4;
+            --color-safetyred: #dc2626;
+            --color-darkconcrete: #363534;
+        }
+    </style>
+
+</head>
+
+<body class="bg-concrete text-black font-sans antialiased">
+
+    <header class="   mx-auto border-x border-b-5 px-6 py-4 flex items-center
+                    flex-col md:flex-row gap-4">
+
+        <div class="font-bold tracking-wider uppercase text-xl">
+            Student Portfolio
+        </div>
+
+        
+        <nav class="mr-3 pr-3 md:ml-auto">
+            <ul class="flex font-bold gap-8 tracking-widest uppercase text-sm items-center">
+                <li><a href="index.html" class="hover:text-safetyred underline hover:underline-offset-4 transition-all">Home</a></li>
+                <li><a href="projects.html" class="hover:text-safetyred underline transition-all hover:underline-offset-4">Projects</a></li>
+                <li><a href="contact.html" class="hover:text-safetyred underline transition-all hover:underline-offset-4">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button class=" bg-black px-3 py-2 text-white hover:text-safetyred font-bold tracking-wider uppercase text-sm">Download CV</button>
+    </header>
+
+    <div class="p-6 mb-8     mx-auto flex flex-col uppercase tracking-tight">
+
+        <div class="border-b-1 border-darkconcrete py-8">
+        <div class="border-l-3 border-darkconcrete px-6 md:w-fit">
+            <h1 class="font-extrabold text-4xl mb-3 tracking-tighter lg:text-6xl">
+                LEAVE YOUR<br>
+                <span class="tracking-tight text-safetyred italic underline">MARK.</span>
+            </h1>
+            <p class="font-mono font-bold text-darkconcrete max-w-lg w-full">
+                An archival collection of academic and personal projects focusing on structural integrity, computational design, and interactive systems. 2025 - 2026.
+            </p>     
+        </div>
+        </div>
+    </div>
+    
+    <main 
+    class="   mx-auto px-6 mb-12
+            grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+
+            
+        <!--  <form> Box Height: Added self-start so the form hugs its own content instead of stretching to match <aside> height (rows="13" on Message). -->
+        <form class="uppercase lg:col-span-7 p-8 border-darkconcrete/40 border-2 bg-darkconcrete/40 flex flex-col gap-8 self-start">
+
+            <!-- Row 1 Inputs (Name & Email): Wrapped in grid grid-cols-2 gap-2 with w-full so Email Address aligns flush to the right edge. -->
+            <div class="grid grid-cols-2 gap-2">
+                <!-- Full Name -->
+                <div>
+                    <label for="name" class="block text-sm font-bold font-mono tracking-widest uppercase text-darkconcrete w-full">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        name="name"
+                        id="name"
+                        placeholder="FULL NAME"
+                        class="w-full  border-darkconcrete border-2  text-white px-6 py-3.5 text-xs font-bold uppercase tracking-widest hover:bg-safetyred transition-colors"
+                    />
+                </div>
+                <!-- Email Address -->
+                <div>
+                    <label for="email" class="block text-sm font-bold font-mono tracking-widest uppercase text-darkconcrete w-full ml-auto">
+                        Email Address
+                    </label>                    
+                    <input
+                        type="email"
+                        name="email"
+                        id="email"
+                        placeholder="CLIENT@DOMAIN.COM"
+                        class="w-full gap-8 border-darkconcrete border-2 text-white px-6 py-3.5 text-xs font-bold uppercase tracking-widest hover:bg-safetyred transition-colors"
+                    />                
+                </div>   
+            </div>
+
+
+                <!-- Subject -->
+                <div class="flex flex-col gap-2">
+                <label for="subject" class="text-sm font-bold font-mono tracking-widest uppercase text-darkconcrete">
+                    Subject
+                </label>
+
+                <input
+                    type="text"
+                    name="subject"
+                    id="subject"
+                    placeholder="PROJECT_COLLABORATION"
+                    class=" flex flex-col gap-2 border-darkconcrete border-2  text-white px-6 py-3.5 text-xs font-bold uppercase tracking-widest hover:bg-safetyred transition-colors"
+                />
+                </div>
+
+                <!-- Message -->
+                <div class="flex flex-col gap-2">
+                <label for="message" class="text-sm font-bold font-mono tracking-widest uppercase text-darkconcrete">
+                    Message
+                </label>
+
+                <textarea
+                    rows="13"
+                    name="message"
+                    id="message"
+                    placeholder="DESCRIBE THE SCOPE"
+                    class="w-full bg-white/80 border border-darkconcrete/30 px-3 py-2 text-sm font-mono focus:outline-none focus:border-black transition-colors"
+                ></textarea>
+            </div>
+            <!-- Submit Button -->
+            <div>
+                <button
+                type="submit"
+                class="bg-black text-white px-9 py-3  text-sm text-center font-bold font-mono uppercase tracking-wide hover:bg-safetyred transition-colors"
+                >
+                Initialize Contact <span class="text-xl text-darkconcrete">&#8594;</span>
+                </button>
+            </div>
+        </form>
+
+            <aside class="lg:col-span-5 flex flex-col gap-4">
+                <p class="text-darkconcrete  flex items-center gap-2 text-sm font-mono font-bold uppercase tracking-widest"><span class="w-4 h-1 bg-darkconcrete"></span>GEOGRAPHIC NODE</p>
+                <h3 class=" font-extrabold tracking-tight uppercase text-3xl py-4">METRO_STATION_404</h3>
+                <address class="uppercase font-mono text-darkconcrete font-bold tracking-wide not-italic mb-auto">                    128 Tech Pavilion, Level 02<br>
+                    Zurich, Switzerland CH-8001</address>
+
+                    <iframe class="grayscale w-full aspect-video"
+                    style="border:0"
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade"
+                    src="https://maps.google.com/maps?q=zurich&t=m&z=13&ie=UTF8&iwloc=&output=embed">
+                    </iframe>
+                
+
+                <p class="text-darkconcrete  flex items-center gap-2 text-sm font-mono font-bold uppercase tracking-widest"><span class="w-4 h-1 bg-darkconcrete"></span>Direct Reach</p>
+                <div class="flex border-b border-darkconcrete/30 text-sm font-bold uppercase hover:text-safetyred transition-colors justify-between">
+                <h3 class="font-extrabold tracking-tight uppercase text-xl py-4">Hello@StudioArchive.io</h3><span class="py-4 text-2xl text-darkconcrete">↗︎</span>
+                </div>
+                
+                <div class="flex border-b border-darkconcrete/30 text-sm font-bold uppercase hover:text-safetyred transition-colors justify-between">
+                <h3 class=" font-extrabold tracking-tight uppercase text-xl py-4">+41 000 000 000</h3><span class="py-4 text-2xl text-darkconcrete">↗︎</span>
+                </div>
+
+
+                <p class="text-darkconcrete flex items-center gap-2 text-sm font-mono font-bold uppercase tracking-widest"><span class="w-4 h-1 bg-darkconcrete"></span>Digital Presence</p>
+                <div class="flex flex-wrap gap-1 mt-2">
+                <button class="border border-darkconcrete px-3 py-2 text-sm font-bold tracking-tight text-darkconcrete hover:text-white hover:bg-safetyred transition-colors">INSTAGRAM ↗︎</button>
+                <button class="border border-darkconcrete px-3 py-2 text-sm font-bold tracking-tight text-darkconcrete hover:text-white hover:bg-safetyred transition-colors">LINKEDIN ↗︎</button> 
+                <button class="border border-darkconcrete px-3 py-2 text-sm font-bold tracking-tight text-darkconcrete hover:text-white hover:bg-safetyred transition-colors">GITHUB ↗︎</button> 
+                </div>
+            </aside>
+        </main>
+
+
+
+
+
+    <footer>
+        <div class="   mx-auto bg-darkconcrete/40 border-t-3 font-bold uppercase p-6 flex flex-col justify-between tracking-wider flex-col items-center gap-3 md:flex-row md:justify-between">
+            <h3 class="text-sm"> &copy; Architectural Systems. All Rights Reserved</h3>
+            <nav>
+                <ul class="flex underline text-darkconcrete gap-6 ">
+                    <li class="hover:text-safetyred"><a href="#">LinkedIn</a></li>
+                    <li class="hover:text-safetyred"><a href="#">GitHub</a></li>
+                    <li class="hover:text-safetyred"><a href="#">Instagram</a></li>
+                </ul>
+            </nav>
+        </div>
+       
+    </footer>
+
+</body>
+</html>
